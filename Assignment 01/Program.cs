@@ -139,3 +139,34 @@
 //string? reviewer = null;
 //Console.WriteLine($"هل reviewer = null \n {reviewer == null}");
 #endregion
+
+#region Q13
+//Requirements
+//Declare a Book? book = null;. Use ?. to safely read book.Title without crashing the
+//program, and print the result
+//حل المسألة
+//using Assignment_01;
+//Book? book = null;
+//Console.WriteLine(book?.Title);
+#endregion
+
+#region Q14
+//Requirements
+//Using title from the previous question, use ?? to print "Untitled" if title is null. Then use ??=
+//to assign title the value "Untitled" only if it's still null.
+//حل المسألة
+//string titel = book?.Title?? "Untitled";
+//Console.WriteLine(titel);
+//titel ??= "Untitled";
+//Console.WriteLine(titel);
+#endregion
+
+#region Q15
+//Requirements
+//Given string? name = "Ahmed"; (you are sure it's not null here), assign it to a non-nullable
+//string confirmedName using the ! operator.
+//حل المسألة
+//string? name = "Ahmed";
+//string confirmedName = name!;
+//Console.WriteLine(confirmedName);
+#endregion
